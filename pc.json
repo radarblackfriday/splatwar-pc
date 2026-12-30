@@ -1,0 +1,68 @@
+{
+    "n":  71,
+    "texto":  "",
+    "launcher_n":  1,
+    "launcher":  {
+                     "nome":  "SPLATWAR_Launcher.exe",
+                     "tamanho":  397824,
+                     "sha256":  "03df11db8b4680fcb54c0f24efce69de0eccc7d368e33a50a0858a6ab1db5911",
+                     "partes":  [
+                                    {
+                                        "url":  "SPLATWAR_Launcher.exe",
+                                        "tamanho":  397824,
+                                        "sha256":  "03df11db8b4680fcb54c0f24efce69de0eccc7d368e33a50a0858a6ab1db5911"
+                                    }
+                                ]
+                 },
+    "arquivos":  [
+                     {
+                         "nome":  "SPLATWAR.exe",
+                         "tamanho":  76737536,
+                         "sha256":  "68eaf33a3ea3bbcae8ce45415e18142d9669efa28746d97d818a36151ec8e5cd",
+                         "partes":  [
+                                        {
+                                            "url":  "p_690a797530f1c5eb.bin",
+                                            "tamanho":  29771980,
+                                            "sha256":  "690a797530f1c5eb9c21ecd902b5079ba1ce271129a45dfe982d7b37d65c46fd"
+                                        }
+                                    ]
+                     },
+                     {
+                         "nome":  "SPLATWAR.pck",
+                         "tamanho":  511012876,
+                         "sha256":  "12bd49fd39f27557d354d981380bf9cacb55841fd0bae79cbd1b71b9e51f2d84",
+                         "partes":  [
+                                        {
+                                            "url":  "p_8a0233e32586c00d.bin",
+                                            "tamanho":  94371840,
+                                            "sha256":  "8a0233e32586c00dc0c7c54907dde944a612b9e9925d2d415682b973f722ab98"
+                                        },
+                                        {
+                                            "url":  "p_b7a344c595a9bfc9.bin",
+                                            "tamanho":  94371840,
+                                            "sha256":  "b7a344c595a9bfc9bc03f0938aa828886e5003158986edb1cccce22062ada03b"
+                                        },
+                                        {
+                                            "url":  "p_3a78db5e072da14c.bin",
+                                            "tamanho":  94371840,
+                                            "sha256":  "3a78db5e072da14c366e96bac5d9c31dc0d7afce8196565e6ace2f71b6bada01"
+                                        },
+                                        {
+                                            "url":  "p_01803d148c9aca09.bin",
+                                            "tamanho":  94371840,
+                                            "sha256":  "01803d148c9aca09a1345836b7b7429ce3af98f23800da09a986622233d65a88"
+                                        },
+                                        {
+                                            "url":  "p_db132ac841683c12.bin",
+                                            "tamanho":  94371840,
+                                            "sha256":  "db132ac841683c12f6b5b05a18473b437150fb09e871bef77378b00758f1dc94"
+                                        },
+                                        {
+                                            "url":  "p_2d08b52d6c96cfd7.bin",
+                                            "tamanho":  39305296,
+                                            "sha256":  "2d08b52d6c96cfd7f81dbc898aa15b1edaf861ae3659cba91268384affd3d0a7"
+                                        }
+                                    ]
+                     }
+                 ]
+}
