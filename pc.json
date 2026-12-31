@@ -1,6 +1,6 @@
 {
-    "n":  73,
-    "texto":  "A temporada ganhou reforço: chegaram o LUKE, o SKENY CÓSMICO (ULTRA, com aura azul) e o NEKO ONI! Agora dá para guardar 3 HUDs diferentes e trocar na hora. Movimentos mais lisos e correção de fechamentos ao entrar em outra partida. E o BATE-BATE COROA ROXA também chegou ao PC.",
+    "n":  74,
+    "texto":  "AUG A3 de graça com LUNETA 3x, e a skin LEÃO DOURADO na loja! Todos os personagens com pegada tática nova, BASTÃO BANANA, e o bastão e o bate-bate agora ficam na mão até deslizando, pulando e deitando.",
     "launcher_n":  1,
     "launcher":  {
                      "nome":  "SPLATWAR_Launcher.exe",
@@ -66,13 +66,13 @@
                      },
                      {
                          "nome":  "atualizacao.pck",
-                         "tamanho":  31512620,
-                         "sha256":  "954054992e12f4c6dbbca775ef7194864892101f6f4620fbccbfce3032f9e118",
+                         "tamanho":  44007404,
+                         "sha256":  "6a1cb63c1190b0db466133c6e42251d1a94b805df6eddc9259044f4ee648ba1a",
                          "partes":  [
                                         {
-                                            "url":  "p_5cdb1b5796610a5b.bin",
-                                            "tamanho":  31522095,
-                                            "sha256":  "5cdb1b5796610a5bf262ba35f7e9014a15e4240b92a2ad81d08324efbf3debfb"
+                                            "url":  "p_89d3a07ffd2fb42d.bin",
+                                            "tamanho":  44020627,
+                                            "sha256":  "89d3a07ffd2fb42d6f96f95aa36c33e8455b58d24bac102991228b87f895f717"
                                         }
                                     ]
                      }
