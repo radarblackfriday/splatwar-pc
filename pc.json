@@ -1,6 +1,6 @@
 {
-    "n":  77,
-    "texto":  "Com o BASTÃO ou o BATE-BATE na mão, a arma não volta mais sozinha: toque no botão da arma para voltar. Todo mundo precisa desta atualização para jogar online.",
+    "n":  78,
+    "texto":  "Agora uma mancha vermelha mostra de onde vem o tiro, os bots enfrentam você, a sombra liga e desliga em qualquer gráfico e o jogo ficou mais leve com muita gente.",
     "launcher_n":  1,
     "launcher":  {
                      "nome":  "SPLATWAR_Launcher.exe",
@@ -66,13 +66,13 @@
                      },
                      {
                          "nome":  "atualizacao.pck",
-                         "tamanho":  44629564,
-                         "sha256":  "a44fac52d5f10c6f88ed5ad07f6fb0042f8902c0c2a7683520a0e1357dffe53e",
+                         "tamanho":  46616364,
+                         "sha256":  "35c2179d0597e9d3fb921b51662d8da08a557b19ed1e23e86ed042373e8d746e",
                          "partes":  [
                                         {
-                                            "url":  "p_d53e9f4ee7096c3b.bin",
-                                            "tamanho":  44642969,
-                                            "sha256":  "d53e9f4ee7096c3b1a8034c4515fe937d5fd04cea3f9ea11e233567384b4a5d3"
+                                            "url":  "p_d210fd76a36d1052.bin",
+                                            "tamanho":  46630385,
+                                            "sha256":  "d210fd76a36d105254d1f979ef20cf2abe4e7f7d3c78ff5c2992627522743e26"
                                         }
                                     ]
                      }
