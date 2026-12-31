@@ -1,6 +1,6 @@
 {
-    "n":  75,
-    "texto":  "AUG A3 mais forte, com 28 de dano, e KILL FEED do leão para quem tem a LEÃO DOURADO! PC e celular jogam juntos, a BANDEIRA vale patente, bots que jogam de verdade e BATE-BATE por 100 diamantes ou de graça por missão.",
+    "n":  76,
+    "texto":  "A CAPTURA DA BANDEIRA agora soma os pontos da patente! MIRAS para equipar de graça em ARMAS: RED DOT ou 3x, também na AUG A3. O BATE-BATE não fecha mais o jogo, e a corrida na partida voltou ao normal.",
     "launcher_n":  1,
     "launcher":  {
                      "nome":  "SPLATWAR_Launcher.exe",
@@ -66,13 +66,13 @@
                      },
                      {
                          "nome":  "atualizacao.pck",
-                         "tamanho":  44290972,
-                         "sha256":  "ea67399eb03fe0dd5eca04c613f5bc533f21942cef4bef84e644fabda2b0c4e0",
+                         "tamanho":  44502476,
+                         "sha256":  "981b099c53132636d355e3d50c33c466f37d2ba57f020cfe4407b3bbc7975d89",
                          "partes":  [
                                         {
-                                            "url":  "p_3832a62c8fd829c0.bin",
-                                            "tamanho":  44304320,
-                                            "sha256":  "3832a62c8fd829c01743cc9fc4489e754206391c386dd2b7919c9f482420ac1a"
+                                            "url":  "p_60a4f64878b300b6.bin",
+                                            "tamanho":  44515837,
+                                            "sha256":  "60a4f64878b300b6371484983d5ccad629f9299336c159997783a4869b1cd21c"
                                         }
                                     ]
                      }
