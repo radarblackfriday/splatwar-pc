@@ -1,6 +1,6 @@
 {
-    "n":  71,
-    "texto":  "",
+    "n":  73,
+    "texto":  "A temporada ganhou reforço: chegaram o LUKE, o SKENY CÓSMICO (ULTRA, com aura azul) e o NEKO ONI! Agora dá para guardar 3 HUDs diferentes e trocar na hora. Movimentos mais lisos e correção de fechamentos ao entrar em outra partida. E o BATE-BATE COROA ROXA também chegou ao PC.",
     "launcher_n":  1,
     "launcher":  {
                      "nome":  "SPLATWAR_Launcher.exe",
@@ -61,6 +61,18 @@
                                             "url":  "p_2d08b52d6c96cfd7.bin",
                                             "tamanho":  39305296,
                                             "sha256":  "2d08b52d6c96cfd7f81dbc898aa15b1edaf861ae3659cba91268384affd3d0a7"
+                                        }
+                                    ]
+                     },
+                     {
+                         "nome":  "atualizacao.pck",
+                         "tamanho":  31512620,
+                         "sha256":  "954054992e12f4c6dbbca775ef7194864892101f6f4620fbccbfce3032f9e118",
+                         "partes":  [
+                                        {
+                                            "url":  "p_5cdb1b5796610a5b.bin",
+                                            "tamanho":  31522095,
+                                            "sha256":  "5cdb1b5796610a5bf262ba35f7e9014a15e4240b92a2ad81d08324efbf3debfb"
                                         }
                                     ]
                      }
