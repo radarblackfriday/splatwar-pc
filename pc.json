@@ -1,6 +1,6 @@
 {
-    "n":  80,
-    "texto":  "Evento OPERAÇÃO 2027: chame amigos e ganhe a SUZY e o PEDRO, e 500 diamantes com a VIPER. PASSE DE BATALHA novo, cinco personagens na loja, lobby novo, Desert Eagle de graça, roleta renovada e temporada nova com duas skins para o TOP 5.",
+    "n":  81,
+    "texto":  "A mira abre lisa, sem travadinha. O FPS não fica mais preso em 60 nem sobe sozinho. Conexão mais rápida, mapas sem piscar, rosto dos personagens firme, kill feed ajustável no PC e convite mais fácil na OPERAÇÃO 2027.",
     "launcher_n":  1,
     "launcher":  {
                      "nome":  "SPLATWAR_Launcher.exe",
@@ -66,18 +66,18 @@
                      },
                      {
                          "nome":  "atualizacao.pck",
-                         "tamanho":  137123532,
-                         "sha256":  "8aeca5f21ad9a98b7eb61780f2073c9f2136bfead4bb3f984a1b960bb2ca0496",
+                         "tamanho":  145136044,
+                         "sha256":  "1ab35a49c545f37202b1a1aec668ced703dfe274b4b663747c31c7ec390a6a5b",
                          "partes":  [
                                         {
-                                            "url":  "p_c5241d8987574461.bin",
+                                            "url":  "p_c60f2f2d24d68cd5.bin",
                                             "tamanho":  94371840,
-                                            "sha256":  "c5241d89875744612b38c876ed4dbe4075cbd48626fab30138230bef457734b5"
+                                            "sha256":  "c60f2f2d24d68cd5038cd5b1c902f8708ae979935ad1149781afec969f127b9a"
                                         },
                                         {
-                                            "url":  "p_cecd8295526de38c.bin",
-                                            "tamanho":  42793097,
-                                            "sha256":  "cecd8295526de38cf78265b48604d5aec5a5d5acecef79913b69315b8d415d1f"
+                                            "url":  "p_155baab9cc96ce97.bin",
+                                            "tamanho":  50808019,
+                                            "sha256":  "155baab9cc96ce9738d44283cc1f47fc72f03f927017db2ac0f241f44de83c1c"
                                         }
                                     ]
                      }
