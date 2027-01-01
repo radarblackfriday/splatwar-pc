@@ -1,6 +1,6 @@
 {
-    "n":  79,
-    "texto":  "A lente da mira e o cenário em volta agora têm o mesmo zoom, a mira 3x aproxima um pouco menos e o pulo não passa mais por cima de caixotes no meio do tiroteio.",
+    "n":  80,
+    "texto":  "Evento OPERAÇÃO 2027: chame amigos e ganhe a SUZY e o PEDRO, e 500 diamantes com a VIPER. PASSE DE BATALHA novo, cinco personagens na loja, lobby novo, Desert Eagle de graça, roleta renovada e temporada nova com duas skins para o TOP 5.",
     "launcher_n":  1,
     "launcher":  {
                      "nome":  "SPLATWAR_Launcher.exe",
@@ -66,13 +66,18 @@
                      },
                      {
                          "nome":  "atualizacao.pck",
-                         "tamanho":  46623692,
-                         "sha256":  "2a2bfb0ef768b57d4ed9b60857fd649cbde30e4287edf879a3ac9cb6f72c4e88",
+                         "tamanho":  137123532,
+                         "sha256":  "8aeca5f21ad9a98b7eb61780f2073c9f2136bfead4bb3f984a1b960bb2ca0496",
                          "partes":  [
                                         {
-                                            "url":  "p_cb478110e730912a.bin",
-                                            "tamanho":  46637698,
-                                            "sha256":  "cb478110e730912ac61f21b0bf0bcb58db29048858b0f150328aa18927acf71f"
+                                            "url":  "p_c5241d8987574461.bin",
+                                            "tamanho":  94371840,
+                                            "sha256":  "c5241d89875744612b38c876ed4dbe4075cbd48626fab30138230bef457734b5"
+                                        },
+                                        {
+                                            "url":  "p_cecd8295526de38c.bin",
+                                            "tamanho":  42793097,
+                                            "sha256":  "cecd8295526de38cf78265b48604d5aec5a5d5acecef79913b69315b8d415d1f"
                                         }
                                     ]
                      }
