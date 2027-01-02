@@ -1,6 +1,6 @@
 {
-    "n":  82,
-    "texto":  "A terceira pessoa voltou: câmera atrás do personagem e mira padrão na tela. As miras de equipar saíram e cada arma voltou ao original.",
+    "n":  83,
+    "texto":  "Pistola em todos os modos, conjuntos de armas para trocar antes da rodada, dano por parte do corpo e colete que solta pedaços. A terceira pessoa continua, com a mira padrão na tela.",
     "launcher_n":  1,
     "launcher":  {
                      "nome":  "SPLATWAR_Launcher.exe",
@@ -66,18 +66,18 @@
                      },
                      {
                          "nome":  "atualizacao.pck",
-                         "tamanho":  145149004,
-                         "sha256":  "24d2198d919782f2e878c5bcd0260e3c2324044ee6b40e2fa68f55666db61f93",
+                         "tamanho":  145265628,
+                         "sha256":  "c7afbf4a31d18e5c81c6a6197d11c3bc5a63bf8803ec2bd99dfd425f5010e81d",
                          "partes":  [
                                         {
-                                            "url":  "p_c0a73d3fd0867c6a.bin",
+                                            "url":  "p_ef93530ce2794e27.bin",
                                             "tamanho":  94371840,
-                                            "sha256":  "c0a73d3fd0867c6a361cd0f2b664b7fb9e711eddd9e62dc2bc7ee66da818b9d2"
+                                            "sha256":  "ef93530ce2794e27c788687e9310433c75ce15ffe5d1482869cbbe35576d2a14"
                                         },
                                         {
-                                            "url":  "p_a266fdfe87b00702.bin",
-                                            "tamanho":  50820991,
-                                            "sha256":  "a266fdfe87b00702a9d24bedcbdf83c7dfd8451cce4d8e6af8fcf6ddfb350c8c"
+                                            "url":  "p_f44438ac59844ae8.bin",
+                                            "tamanho":  50937638,
+                                            "sha256":  "f44438ac59844ae8187cfe6364bfd4ef7cbc8d3bcfc4475ba577f05d54875e5f"
                                         }
                                     ]
                      }
