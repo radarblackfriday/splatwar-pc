@@ -1,6 +1,6 @@
 {
-    "n":  81,
-    "texto":  "A mira abre lisa, sem travadinha. O FPS não fica mais preso em 60 nem sobe sozinho. Conexão mais rápida, mapas sem piscar, rosto dos personagens firme, kill feed ajustável no PC e convite mais fácil na OPERAÇÃO 2027.",
+    "n":  82,
+    "texto":  "A terceira pessoa voltou: câmera atrás do personagem e mira padrão na tela. As miras de equipar saíram e cada arma voltou ao original.",
     "launcher_n":  1,
     "launcher":  {
                      "nome":  "SPLATWAR_Launcher.exe",
@@ -66,18 +66,18 @@
                      },
                      {
                          "nome":  "atualizacao.pck",
-                         "tamanho":  145136044,
-                         "sha256":  "1ab35a49c545f37202b1a1aec668ced703dfe274b4b663747c31c7ec390a6a5b",
+                         "tamanho":  145149004,
+                         "sha256":  "24d2198d919782f2e878c5bcd0260e3c2324044ee6b40e2fa68f55666db61f93",
                          "partes":  [
                                         {
-                                            "url":  "p_c60f2f2d24d68cd5.bin",
+                                            "url":  "p_c0a73d3fd0867c6a.bin",
                                             "tamanho":  94371840,
-                                            "sha256":  "c60f2f2d24d68cd5038cd5b1c902f8708ae979935ad1149781afec969f127b9a"
+                                            "sha256":  "c0a73d3fd0867c6a361cd0f2b664b7fb9e711eddd9e62dc2bc7ee66da818b9d2"
                                         },
                                         {
-                                            "url":  "p_155baab9cc96ce97.bin",
-                                            "tamanho":  50808019,
-                                            "sha256":  "155baab9cc96ce9738d44283cc1f47fc72f03f927017db2ac0f241f44de83c1c"
+                                            "url":  "p_a266fdfe87b00702.bin",
+                                            "tamanho":  50820991,
+                                            "sha256":  "a266fdfe87b00702a9d24bedcbdf83c7dfd8451cce4d8e6af8fcf6ddfb350c8c"
                                         }
                                     ]
                      }
